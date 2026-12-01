@@ -6,4 +6,4 @@ compatibility_date = "2026-11-01"
 # are NOT set here - use `wrangler secret put <NAME>`. See docs/SETUP.md.
 [vars]
 APP_REGISTRY = "{\"inc-plotter-app\":\"INC-NZ/inc-plotter-app\"}"
-ALLOWED_ORIGINS = "https://CHANGE-ME-plotter-app-origin"
+ALLOWED_ORIGINS = ""   # empty = allow any origin (key still required). Set real origins when embedding.
