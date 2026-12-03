@@ -25,5 +25,7 @@ Issues is possible; see docs/SETUP.md for when that would make sense.)
 ## Status
 - [x] Worker (creates issues, optional Teams ping)
 - [x] Widget (floating button, bug/suggestion form, auto-captures page/user/version)
-- [ ] Deployed to Cloudflare + secrets set (see docs/SETUP.md)
-- [ ] Embedded in inc-plotter-app (pilot), then the other apps
+- [x] Deployed to Cloudflare + secrets set (see docs/SETUP.md)
+- [x] Live in the quote review app (inc-pricing, filed to inc-work-manager)
+- [ ] Teams ping (needs a Teams Workflows webhook, see docs/SETUP.md)
+- [ ] Embedded in inc-plotter-app once it has a UI, then the other apps

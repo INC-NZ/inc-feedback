@@ -5,5 +5,5 @@ compatibility_date = "2026-11-01"
 # Edit these for your deployment. Secrets (GITHUB_TOKEN, FEEDBACK_KEY, TEAMS_WEBHOOK)
 # are NOT set here - use `wrangler secret put <NAME>`. See docs/SETUP.md.
 [vars]
-APP_REGISTRY = "{\"inc-plotter-app\":\"INC-NZ/inc-plotter-app\"}"
+APP_REGISTRY = "{\"inc-plotter-app\":\"INC-NZ/inc-plotter-app\",\"inc-pricing\":\"INC-NZ/inc-work-manager\"}"
 ALLOWED_ORIGINS = ""   # empty = allow any origin (key still required). Set real origins when embedding.

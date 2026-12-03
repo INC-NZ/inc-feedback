@@ -15,10 +15,22 @@ Copy the token.
     # and APP_REGISTRY to map each app id to its repo.
     wrangler secret put GITHUB_TOKEN      # paste the PAT
     wrangler secret put FEEDBACK_KEY      # any long random string; the widget sends this
-    wrangler secret put TEAMS_WEBHOOK     # optional; skip to disable Teams pings
+    wrangler secret put TEAMS_WEBHOOK     # optional; skip to disable Teams pings (see 2b)
     wrangler deploy
 Note the deployed URL, e.g. https://inc-feedback.<subdomain>.workers.dev
 The widget posts to `<that URL>/feedback`.
+
+## 2b. Teams ping (optional)
+Teams retired the old Incoming Webhook connector, so use a Workflows webhook:
+1. In Teams, open the channel the pings should go to, click the channel's ... menu > Workflows.
+2. Pick "Send webhook alerts to a channel", name it "INC app feedback", Next, check the team
+   and channel, Add workflow.
+3. Copy the URL it shows, then from the worker folder:
+       wrangler secret put TEAMS_WEBHOOK     # paste the URL
+       wrangler deploy
+4. Send a test from the app's Feedback button. The card shows the app, the summary, who sent it,
+   and an "Open #N" button to the GitHub issue.
+The Worker sends an Adaptive Card because that is the only payload a Workflows webhook posts.
 
 ## 3. Embed in an app
 Add once, near the end of the app's HTML:
